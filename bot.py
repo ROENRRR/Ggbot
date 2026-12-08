@@ -5,9 +5,7 @@ from telegram import Bot
 TOKEN = os.environ["TELEGRAM_TOKEN"]
 CHAT_ID = int(os.environ["CHAT_ID"])
 
-from datetime import datetime
-time_now = datetime.now().strftime("%Y-%m-%d %H:%M")
-POST = f"لا حول ولا قوة إلا بالله.\n🕒 {time_now}"
+   POST = "لا حول ولا قوة إلا بالله."
 
 async def main():
     bot = Bot(token=TOKEN)
